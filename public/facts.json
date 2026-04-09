@@ -1,0 +1,60 @@
+{
+  "@graph": [
+    {
+      "@id": "https://art-heights.com/#organization",
+      "url": "https://art-heights.com",
+      "name": "art‑heights.com",
+      "@type": "Organization",
+      "sameAs": [],
+      "legalName": "art‑heights.com",
+      "identifier": [
+      ],
+      "makesOffer": [],
+      "description": "No information found for art‑heights.com in web search results.",
+      "contactPoint": {
+        "url": "https://art-heights.com/contact",
+        "@type": "ContactPoint",
+        "contactType": "customer service"
+      },
+      "hasCredential": []
+    },
+    {
+      "@id": "https://art-heights.com/#logo",
+      "url": "https://art-heights.com/logo.png",
+      "@type": "ImageObject",
+      "width": 300,
+      "height": 300,
+      "contentUrl": "https://art-heights.com/logo.png",
+      "encodingFormat": "image/png"
+    },
+    {
+      "@id": "https://art-heights.com/#brand",
+      "url": "https://art-heights.com",
+      "logo": {
+        "@id": "https://art-heights.com/#logo"
+      },
+      "name": "art‑heights.com",
+      "@type": "Brand"
+    },
+    {
+      "@id": "https://art-heights.com/#website",
+      "url": "https://art-heights.com",
+      "name": "art‑heights.com",
+      "@type": "WebSite",
+      "publisher": {
+        "@id": "https://art-heights.com/#organization"
+      },
+      "inLanguage": "en-US",
+      "description": "No description found for art‑heights.com in web search results.",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://art-heights.com/search?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      }
+    }
+  ],
+  "@context": "https://schema.org"
+}
